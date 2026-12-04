@@ -1,0 +1,49 @@
+﻿# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Secrets & local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SQL Server & database artifacts
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+*.dacpac
+*.jfm
+*.db
+*.sqlite3
+
+# Local LLM weights, vector stores & large data dumps
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+models/
+chroma_db/
+faiss_index/
+data/raw/
+*.parquet
+*.csv
+
+# OS & editor clutter (keep shared .vscode configs)
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

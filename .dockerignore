@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.git/
+.env
+.env.*
+!.env.example
+tests/
+sql/
+*.bak
+*.dacpac
+*.gguf
+*.safetensors
